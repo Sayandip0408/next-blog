@@ -16,7 +16,7 @@
     "jsonwebtoken": "^9.0.2",
     "mongoose": "^8.8.1",
     "motion": "^11.11.17",
-    "next": "14.2.15",
+    "next": "14.2.35",
     "next-cloudinary": "^6.16.0",
     "nodemailer": "^6.9.16",
     "react": "^18",
